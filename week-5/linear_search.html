@@ -1,0 +1,23 @@
+<html>
+<head>
+    <title>Linear Search</title>
+</head>
+<body>
+<h2>Linear Search</h2>
+<script>
+let arr = [10, 20, 30, 40, 50];
+let key = parseInt(prompt("Enter the element to search:"));
+let found = false;
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] == key) {
+        document.write("Element found at position: " + (i + 1));
+        found = true;
+        break;
+    }
+}
+if (!found) {
+    document.write("Element Not Found");
+}
+</script>
+</body>
+</html>
