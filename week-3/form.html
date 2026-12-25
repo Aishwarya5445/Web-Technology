@@ -1,0 +1,64 @@
+<html>
+<head>
+    <title>Personal Details Form</title>
+</head>
+<body>
+<h1>Personal Details Form</h1>
+<form action="#" method="post">
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label>Full Name:</label>
+        <input type="text" name="name"  placeholder="Enter your name"  required maxlength="50">
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password"  placeholder="Enter password"  required minlength="6">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter email" required>
+        <br><br>
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"  placeholder="Enter phone number" pattern="[0-9]{10}" required>
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+        <label>Time:</label>
+        <input type="time" name="time">
+        <br><br>
+        <label>Age:</label>
+        <input type="number" name="age"  min="18" max="100">
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="Reading"> Reading
+        <input type="checkbox" name="hobby" value="Sports"> Sports
+        <input type="checkbox" name="hobby" value="Music"> Music
+        <br><br>
+        <label>Upload Photo:</label>
+        <input type="file" name="photo" accept="image/*"> #Specifies which types of files the user can select. image/* allows image files such as JPG, PNG, GIF and JPEG.
+        <br><br>
+        <label>Favourite Color:</label>
+        <input type="color" name="color">
+        <br><br>
+        <label>Address:</label>
+        <textarea name="address" rows="4" cols="30"  placeholder="Enter your address"></textarea>
+        <br><br>
+        <label>Qualification:</label>
+        <select name="qualification">
+            <option value="">Select</option>
+            <option>SSC</option>
+            <option>Intermediate</option>
+            <option>Degree</option>
+            <option>B.Tech</option>
+        </select>
+        <br><br>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+    </fieldset>
+</form>
+</body>
+</html>
